@@ -2,15 +2,15 @@ from pathlib import Path
 
 import torch
 
-from models.diffusion import (
+from ..models.diffusion import (
     ContinuousTimeGaussianDiffusion,
     DiscreteTimeGaussianDiffusion,
     GaussianDiffusion,
 )
-from models.efficient_unet import EfficientUNet
-from models.refinenet import LiDARGenRefineNet
-from utils.lidar import LiDARUtility
-from utils.option import Config
+from ..models.efficient_unet import EfficientUNet
+from ..models.refinenet import LiDARGenRefineNet
+from .lidar import LiDARUtility
+from .option import Config
 
 
 def count_parameters(model: torch.nn.Module) -> int:
